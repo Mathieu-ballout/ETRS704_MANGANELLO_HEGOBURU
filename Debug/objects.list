@@ -1,3 +1,4 @@
+"./Src/arbre.o"
 "./Src/compression.o"
 "./Src/gpio.o"
 "./Src/interrupt.o"

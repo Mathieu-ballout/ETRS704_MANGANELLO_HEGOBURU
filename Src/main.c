@@ -17,7 +17,7 @@ int main(void)
 	occurence(text, tabCaractere);
 			for(uint32_t i = 0; i < 256; i++){
 				if(tabCaractere[i] != '\0'){
-					printf("%c" "%lu\r\n", (char)i, tabCaractere[i]);
+					printf("%c : %lu\r\n", (char)i, tabCaractere[i]);
 				}
 			}
 	while(1){
