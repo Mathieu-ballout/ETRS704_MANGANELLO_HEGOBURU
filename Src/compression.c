@@ -6,6 +6,7 @@
 #include "gpio.h"
 #include "compression.h"
 #include "arbre.h"
+#include "tri.h"
 
 
 //texte non compressé
