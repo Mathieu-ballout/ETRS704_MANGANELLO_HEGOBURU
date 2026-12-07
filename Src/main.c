@@ -16,21 +16,9 @@ int main(void)
 	GPIO_Init();
 	USART2_Init();
 	SYSTICK_Init();
-	uint32_t cptCar = 0;
 	occurence(text, tabCaractere);
-			for(uint32_t i = 0; i < 256; i++){
-				if(tabCaractere[i] != '\0'){
-					printf("%c : %lu\r\n", (char)i, tabCaractere[i]);
-					cptCar ++;
-				}
-			}
-	//struct noeud* arbre[256];
 	creerFeuille(arbreHuffman, tabCaractere);
-	for(uint32_t i = 0; i < cptCar; i++){
-					//if(arbreHuffman[i] != '\0'){
-						printf("%c, %lu \r\n", arbreHuffman[i]->c, arbreHuffman[i]->occurence);
-					//}
-				}
+	afficherArbreHuffman(arbreHuffman, taille);
 	while(1){
 
 	}

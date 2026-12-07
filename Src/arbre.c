@@ -27,3 +27,10 @@ void creerFeuille(struct noeud* arbreHuffman[256], uint32_t tab[256]){
 		}
 	}
 }
+
+void afficherArbreHuffman(struct noeud* arbreHuffman[256], uint32_t taille){
+	printf("Arbre de Huffman : \r\n\n");
+	for(uint32_t i = 0; i < taille; i++){
+						printf("--------------------------------- \r\ncaractère = %c \r\noccurence du caractère = %lu \r\n", arbreHuffman[i]->c, arbreHuffman[i]->occurence);
+				}
+}

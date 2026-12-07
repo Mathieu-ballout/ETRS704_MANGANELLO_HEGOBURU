@@ -17,4 +17,6 @@ extern struct noeud* arbreHuffman[256];
 
 void creerFeuille(struct noeud* arbreHuffman[256], uint32_t tab[256]);
 
+void afficherArbreHuffman(struct noeud* arbreHuffman[256], uint32_t taille);
+
 #endif
