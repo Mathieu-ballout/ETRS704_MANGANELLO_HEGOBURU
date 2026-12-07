@@ -1,9 +1,11 @@
 #include <stdint.h>
 #include <stm32f446xx.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include "main.h"
 #include "gpio.h"
 #include "compression.h"
+#include "arbre.h"
 
 
 //texte non compressé
