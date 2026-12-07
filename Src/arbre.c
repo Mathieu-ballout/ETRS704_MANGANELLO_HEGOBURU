@@ -6,6 +6,7 @@
 #include "gpio.h"
 #include "compression.h"
 #include "arbre.h"
+#include "noeuds.h"
 
 struct noeud* arbreHuffman[256] = {NULL};
 

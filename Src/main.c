@@ -10,6 +10,7 @@
 #include "compression.h"
 #include "arbre.h"
 #include "tri.h"
+#include "noeuds.h"
 
 int main(void)
 {
@@ -19,9 +20,10 @@ int main(void)
 	SYSTICK_Init();
 	occurence(text, tabCaractere);
 	creerFeuille(arbreHuffman, tabCaractere);
+	//triArbre(arbreHuffman, taille);
 	afficherArbreHuffman(arbreHuffman, taille);
-	triArbre(arbreHuffman, taille);
-	afficherArbreHuffman(arbreHuffman, taille);
+	creerNoeuds(arbreHuffman,taille);
+	afficherArbreHuffman(arbreHuffman, 1);
 	while(1){
 
 	}

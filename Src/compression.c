@@ -7,6 +7,7 @@
 #include "compression.h"
 #include "arbre.h"
 #include "tri.h"
+#include "noeuds.h"
 
 
 //texte non compressé
@@ -41,6 +42,7 @@ void occurence( uint8_t* chaine, uint32_t tabCaractere[256]){
 		}
 	}
 	printf("taille : %lu \r\n", taille);
+
 }
 
 

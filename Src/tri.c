@@ -7,6 +7,7 @@
 #include "compression.h"
 #include "arbre.h"
 #include "tri.h"
+#include "noeuds.h"
 
 
 void triArbre(struct noeud* arbreHuffman[256], uint32_t taille){

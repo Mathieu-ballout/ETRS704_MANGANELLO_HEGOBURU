@@ -3,6 +3,7 @@
 "./Src/gpio.o"
 "./Src/interrupt.o"
 "./Src/main.o"
+"./Src/noeuds.o"
 "./Src/syscalls.o"
 "./Src/sysmem.o"
 "./Src/timer.o"
